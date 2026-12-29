@@ -1,6 +1,6 @@
 """Audit whether the binary post-replan verifier separates intervention value.
 
-Offline only. Uses the 96-state second-stage archive and does not modify paper_v5.
+Offline only. Uses the 96-state second-stage archive and does not modify the frozen archive.
 """
 from collections import defaultdict
 from pathlib import Path

@@ -16,4 +16,4 @@ The repository contains aggregate and audit-ready experiment assets. Raw model t
 
 ## Data handling
 
-No author, institution, email, submission, or company metadata is included in this repository.
+Only project code, experiment records, aggregate data, and audit artifacts are included in this repository.

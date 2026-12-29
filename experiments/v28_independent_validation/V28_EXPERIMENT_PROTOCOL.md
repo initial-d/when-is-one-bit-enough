@@ -2,7 +2,6 @@
 
 **Version:** V28-1.0  
 **Freeze time:** 2026-12-25 23:55 Asia/Shanghai  
-**Parent manuscript:** `paper_v27_PR_submission`  
 **Research scope:** independent-task external validation only
 
 ## 1. Objective

@@ -2,7 +2,7 @@
 
 Date: 2026-12-16
 
-This document records the offline validation completed before any paper revision. No new model calls were made and `paper_v5` was not modified.
+This document records the offline validation completed before any result revision. No new model calls were made and the frozen experiment archive was not modified.
 
 ## Data used
 
@@ -110,6 +110,6 @@ The evidence is not strong enough to justify:
 2. Report the 146-state first-stage result and 96-state second-stage result as separate analyses.
 3. Include task-bootstrap intervals and a leave-one-task table.
 4. Keep the verifier-degradation experiment as a boundary analysis, especially the targeted false-pass condition.
-5. Only after these tables are frozen should `paper_v5` be revised.
+5. Only after these tables are frozen should downstream reporting be revised.
 
 Current decision: **validation passes for continued investigation and theory development. It does not yet pass as evidence for an unconditional sufficiency claim.**
