@@ -1,0 +1,11 @@
+{
+  "n_total": 10,
+  "n_mapped": 9,
+  "stop_pass": 7,
+  "fixed_pass": 4,
+  "vgbc_pass": 7,
+  "fixed_regressions": 3,
+  "fixed_rescues": 0,
+  "unmapped": 1,
+  "vgbc_equals_stop": true
+}

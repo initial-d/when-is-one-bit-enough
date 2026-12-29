@@ -1,0 +1,212 @@
+{
+  "models": {
+    "g": {
+      "n": 96,
+      "group_stats": {
+        "pass": {
+          "n": 76,
+          "sum_delta": -2,
+          "mean_delta": -0.02631578947368421,
+          "min_delta": -1,
+          "max_delta": 0,
+          "positive": 0,
+          "zero": 74,
+          "negative": 2,
+          "mean_extra_calls": 1.0,
+          "task_bootstrap": {
+            "mean": -0.029545454545454545,
+            "lo95": -0.07272727272727274,
+            "hi95": 0.0,
+            "n_tasks": 11
+          }
+        },
+        "fail": {
+          "n": 20,
+          "sum_delta": 4,
+          "mean_delta": 0.2,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 4,
+          "zero": 16,
+          "negative": 0,
+          "mean_extra_calls": 1.0,
+          "task_bootstrap": {
+            "mean": 0.13888888888888887,
+            "lo95": 0.0,
+            "hi95": 0.3055555555555555,
+            "n_tasks": 6
+          }
+        }
+      },
+      "vgbc_success": 59,
+      "vgbc_calls": 116,
+      "fixed_repair_success": 57,
+      "mean_repair_cost_interval": [
+        0,
+        0.2
+      ],
+      "policy_grid": [
+        {
+          "lambda": 0,
+          "vgbc_utility": 0.6145833333333334,
+          "oracle_utility": 0.6145833333333334,
+          "regret": 0.0,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        },
+        {
+          "lambda": 0.01,
+          "vgbc_utility": 0.6024999999999999,
+          "oracle_utility": 0.6041666666666671,
+          "regret": 0.0016666666666671492,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        },
+        {
+          "lambda": 0.05,
+          "vgbc_utility": 0.554166666666667,
+          "oracle_utility": 0.5625000000000009,
+          "regret": 0.008333333333333859,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        },
+        {
+          "lambda": 0.1,
+          "vgbc_utility": 0.49374999999999886,
+          "oracle_utility": 0.5104166666666657,
+          "regret": 0.016666666666666885,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        },
+        {
+          "lambda": 0.2,
+          "vgbc_utility": 0.3729166666666666,
+          "oracle_utility": 0.40624999999999956,
+          "regret": 0.03333333333333294,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        },
+        {
+          "lambda": 0.5,
+          "vgbc_utility": 0.010416666666666666,
+          "oracle_utility": 0.09375,
+          "regret": 0.08333333333333333,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        },
+        {
+          "lambda": 1.0,
+          "vgbc_utility": -0.59375,
+          "oracle_utility": -0.4270833333333333,
+          "regret": 0.16666666666666669,
+          "vgbc_success": 0.6145833333333334,
+          "vgbc_calls": 1.2083333333333333
+        }
+      ]
+    },
+    "q": {
+      "n": 96,
+      "group_stats": {
+        "pass": {
+          "n": 75,
+          "sum_delta": 1,
+          "mean_delta": 0.013333333333333334,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 1,
+          "zero": 74,
+          "negative": 0,
+          "mean_extra_calls": 1.0,
+          "task_bootstrap": {
+            "mean": 0.011363636363636364,
+            "lo95": 0.0,
+            "hi95": 0.03409090909090909,
+            "n_tasks": 11
+          }
+        },
+        "fail": {
+          "n": 21,
+          "sum_delta": 4,
+          "mean_delta": 0.19047619047619047,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 4,
+          "zero": 17,
+          "negative": 0,
+          "mean_extra_calls": 1.0,
+          "task_bootstrap": {
+            "mean": 0.44642857142857145,
+            "lo95": 0.14285714285714285,
+            "hi95": 0.8571428571428571,
+            "n_tasks": 7
+          }
+        }
+      },
+      "vgbc_success": 58,
+      "vgbc_calls": 117,
+      "fixed_repair_success": 59,
+      "mean_repair_cost_interval": [
+        0.013333333333333334,
+        0.19047619047619047
+      ],
+      "policy_grid": [
+        {
+          "lambda": 0,
+          "vgbc_utility": 0.6041666666666666,
+          "oracle_utility": 0.65625,
+          "regret": 0.05208333333333337,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        },
+        {
+          "lambda": 0.01,
+          "vgbc_utility": 0.5919791666666666,
+          "oracle_utility": 0.6453125000000003,
+          "regret": 0.05333333333333368,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        },
+        {
+          "lambda": 0.05,
+          "vgbc_utility": 0.5432291666666671,
+          "oracle_utility": 0.6015625000000009,
+          "regret": 0.05833333333333379,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        },
+        {
+          "lambda": 0.1,
+          "vgbc_utility": 0.4822916666666656,
+          "oracle_utility": 0.546874999999999,
+          "regret": 0.06458333333333338,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        },
+        {
+          "lambda": 0.2,
+          "vgbc_utility": 0.36041666666666666,
+          "oracle_utility": 0.43749999999999956,
+          "regret": 0.07708333333333289,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        },
+        {
+          "lambda": 0.5,
+          "vgbc_utility": -0.005208333333333333,
+          "oracle_utility": 0.109375,
+          "regret": 0.11458333333333333,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        },
+        {
+          "lambda": 1.0,
+          "vgbc_utility": -0.6145833333333334,
+          "oracle_utility": -0.4375,
+          "regret": 0.17708333333333337,
+          "vgbc_success": 0.6041666666666666,
+          "vgbc_calls": 1.21875
+        }
+      ]
+    }
+  }
+}

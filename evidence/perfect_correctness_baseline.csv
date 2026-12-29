@@ -1,0 +1,3 @@
+model,label,N,K,stop_success,fixed_success,vgbc_one_stage_success,incorrect_states,positive_states,zero_states,negative_states,net_gain_states,expected_success,expected_gain,expected_rate,vgbc_rate,vgbc_advantage_pp
+g,Gemma 4 31B IT,82,41,30,47,48,52,18,33,1,17,43.40384615384615,13.403846153846153,0.5293151969981238,0.5853658536585366,5.605065666041276
+q,Qwen3.8-27B,82,41,30,42,44,52,14,36,2,12,39.46153846153846,9.461538461538462,0.4812382739212007,0.5365853658536586,5.534709193245781

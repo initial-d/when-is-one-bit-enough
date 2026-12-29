@@ -1,0 +1,86 @@
+{
+  "valid200": {
+    "model_raw_audit": {
+      "g": {
+        "rows": 200,
+        "prompt_sha_unique": 200,
+        "raw_unique": 116
+      },
+      "q": {
+        "rows": 200,
+        "prompt_sha_unique": 200,
+        "raw_unique": 180
+      },
+      "cross_model": {
+        "same_prompt_sha": 0,
+        "same_raw": 11
+      }
+    },
+    "task_audit": {
+      "g": {
+        "tasks": 13,
+        "macro_gain_pp": 8.173076923076923,
+        "signs": {
+          "positive": 6,
+          "tie": 7,
+          "negative": 0
+        },
+        "loo_min_pp": 4.6875,
+        "loo_max_pp": 8.854166666666666
+      },
+      "q": {
+        "tasks": 13,
+        "macro_gain_pp": 7.6923076923076925,
+        "signs": {
+          "positive": 6,
+          "tie": 6,
+          "negative": 1
+        },
+        "loo_min_pp": 5.208333333333333,
+        "loo_max_pp": 8.854166666666666
+      }
+    }
+  },
+  "granularity_budget": {
+    "g": {
+      "ecosystem+binary": {
+        "max_gap_pp": 5.019941043870296,
+        "argmax_K": 16,
+        "gap_at_79_pp": 0.0,
+        "gap_at_41_pp": 3.4570560265758887
+      },
+      "task+binary": {
+        "max_gap_pp": 10.32599271718398,
+        "argmax_K": 28,
+        "gap_at_79_pp": 0.0,
+        "gap_at_41_pp": 8.996589792497545
+      },
+      "state-oracle": {
+        "max_gap_pp": 12.380787237731921,
+        "argmax_K": 28,
+        "gap_at_79_pp": 0.0,
+        "gap_at_41_pp": 9.224900294780646
+      }
+    },
+    "q": {
+      "ecosystem+binary": {
+        "max_gap_pp": 3.6847581064678336,
+        "argmax_K": 11,
+        "gap_at_79_pp": 0.0,
+        "gap_at_41_pp": 3.4109680304454604
+      },
+      "task+binary": {
+        "max_gap_pp": 9.458990809779783,
+        "argmax_K": 34,
+        "gap_at_79_pp": 0.0,
+        "gap_at_41_pp": 8.565978845153467
+      },
+      "state-oracle": {
+        "max_gap_pp": 11.947286284029829,
+        "argmax_K": 26,
+        "gap_at_79_pp": 0.0,
+        "gap_at_41_pp": 8.565978845153467
+      }
+    }
+  }
+}

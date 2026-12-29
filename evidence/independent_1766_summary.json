@@ -1,0 +1,40 @@
+{
+  "task": "psf/requests-1766",
+  "base_commit": "847735553aeda6e6633f2b32e14ba14ba86887a4",
+  "checkpoints": 15,
+  "models": {
+    "gemma4_31b_it": {
+      "stop": 11,
+      "fixed_replan": 10,
+      "gated_escalation": 14,
+      "fixed_breaks": 4,
+      "gated_breaks": 0,
+      "gated_rescues": 3,
+      "fixed_model_calls": 15,
+      "gated_model_calls": 5,
+      "gated_diagnostics": 19,
+      "fixed_cost_units": 26.687,
+      "gated_cost_units": 10.241
+    },
+    "qwen3_8_27b": {
+      "stop": 11,
+      "fixed_replan": 6,
+      "gated_escalation": 14,
+      "fixed_breaks": 8,
+      "gated_breaks": 0,
+      "gated_rescues": 3,
+      "fixed_model_calls": 15,
+      "gated_model_calls": 4,
+      "gated_diagnostics": 19,
+      "fixed_cost_units": 24.315,
+      "gated_cost_units": 8.443
+    }
+  },
+  "caveats": [
+    "15 checkpoints come from one task and are correlated",
+    "the hidden acceptance test is hand-authored for this task",
+    "each intervention has one local edit opportunity",
+    "diagnostic cost is still a convention",
+    "zero breaks are an observation, not a safety guarantee"
+  ]
+}

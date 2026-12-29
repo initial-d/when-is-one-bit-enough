@@ -1,0 +1,24 @@
+{
+  "results": [
+    {
+      "model": "Gemma 4 31B IT",
+      "N": 82,
+      "K": 41,
+      "N0": 30,
+      "incorrect_states": 52,
+      "sum_delta_in_incorrect": 18,
+      "expected_success": 44.19230769230769,
+      "vgbc_one_stage_success": 48
+    },
+    {
+      "model": "Qwen3.8-27B",
+      "N": 82,
+      "K": 41,
+      "N0": 30,
+      "incorrect_states": 52,
+      "sum_delta_in_incorrect": 14,
+      "expected_success": 41.03846153846154,
+      "vgbc_one_stage_success": 44
+    }
+  ]
+}

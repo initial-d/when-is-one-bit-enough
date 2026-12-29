@@ -1,0 +1,117 @@
+{
+  "protocol": "V28-1.0",
+  "official_evaluator": "SWE-bench Verified harness",
+  "prediction_count": 450,
+  "overall": {
+    "n": 450,
+    "resolved": 13,
+    "tested_unresolved": 113,
+    "patch_apply_failed": 324,
+    "tested_n": 126,
+    "resolved_rate_all": 0.028888888888888888,
+    "resolved_rate_tested": 0.10317460317460317
+  },
+  "by_model": {
+    "Gemma-4-31B-IT": {
+      "n": 225,
+      "resolved": 6,
+      "tested_unresolved": 62,
+      "patch_apply_failed": 157,
+      "tested_n": 68,
+      "resolved_rate_all": 0.02666666666666667,
+      "resolved_rate_tested": 0.08823529411764706
+    },
+    "Qwen3.8-27B": {
+      "n": 225,
+      "resolved": 7,
+      "tested_unresolved": 51,
+      "patch_apply_failed": 167,
+      "tested_n": 58,
+      "resolved_rate_all": 0.03111111111111111,
+      "resolved_rate_tested": 0.1206896551724138
+    }
+  },
+  "by_repository": {
+    "astropy": {
+      "n": 19,
+      "resolved": 2,
+      "tested_unresolved": 3,
+      "patch_apply_failed": 14,
+      "tested_n": 5,
+      "resolved_rate_all": 0.10526315789473684,
+      "resolved_rate_tested": 0.4
+    },
+    "django": {
+      "n": 223,
+      "resolved": 5,
+      "tested_unresolved": 52,
+      "patch_apply_failed": 166,
+      "tested_n": 57,
+      "resolved_rate_all": 0.02242152466367713,
+      "resolved_rate_tested": 0.08771929824561403
+    },
+    "matplotlib": {
+      "n": 29,
+      "resolved": 0,
+      "tested_unresolved": 13,
+      "patch_apply_failed": 16,
+      "tested_n": 13,
+      "resolved_rate_all": 0.0,
+      "resolved_rate_tested": 0.0
+    },
+    "pydata": {
+      "n": 17,
+      "resolved": 0,
+      "tested_unresolved": 5,
+      "patch_apply_failed": 12,
+      "tested_n": 5,
+      "resolved_rate_all": 0.0,
+      "resolved_rate_tested": 0.0
+    },
+    "pylint-dev": {
+      "n": 7,
+      "resolved": 0,
+      "tested_unresolved": 2,
+      "patch_apply_failed": 5,
+      "tested_n": 2,
+      "resolved_rate_all": 0.0,
+      "resolved_rate_tested": 0.0
+    },
+    "pytest-dev": {
+      "n": 18,
+      "resolved": 1,
+      "tested_unresolved": 2,
+      "patch_apply_failed": 15,
+      "tested_n": 3,
+      "resolved_rate_all": 0.05555555555555555,
+      "resolved_rate_tested": 0.3333333333333333
+    },
+    "scikit-learn": {
+      "n": 27,
+      "resolved": 4,
+      "tested_unresolved": 7,
+      "patch_apply_failed": 16,
+      "tested_n": 11,
+      "resolved_rate_all": 0.14814814814814814,
+      "resolved_rate_tested": 0.36363636363636365
+    },
+    "sphinx-doc": {
+      "n": 41,
+      "resolved": 1,
+      "tested_unresolved": 8,
+      "patch_apply_failed": 32,
+      "tested_n": 9,
+      "resolved_rate_all": 0.024390243902439025,
+      "resolved_rate_tested": 0.1111111111111111
+    },
+    "sympy": {
+      "n": 69,
+      "resolved": 0,
+      "tested_unresolved": 21,
+      "patch_apply_failed": 48,
+      "tested_n": 21,
+      "resolved_rate_all": 0.0,
+      "resolved_rate_tested": 0.0
+    }
+  }
+}

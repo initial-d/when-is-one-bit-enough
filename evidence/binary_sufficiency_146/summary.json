@@ -1,0 +1,492 @@
+{
+  "n_states_per_model": 146,
+  "n_rows": 292,
+  "models": {
+    "g": {
+      "n": 146,
+      "group_stats": {
+        "pass": {
+          "n": 67,
+          "sum_delta": -1,
+          "mean_delta": -0.014925373134328358,
+          "min_delta": -1,
+          "max_delta": 0,
+          "positive": 0,
+          "zero": 66,
+          "negative": 1,
+          "task_bootstrap": {
+            "mean": -0.038461538461538464,
+            "lo95": -0.11538461538461539,
+            "hi95": 0.0,
+            "n_tasks": 13
+          }
+        },
+        "fail": {
+          "n": 79,
+          "sum_delta": 28,
+          "mean_delta": 0.35443037974683544,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 28,
+          "zero": 51,
+          "negative": 0,
+          "task_bootstrap": {
+            "mean": 0.48730158730158735,
+            "lo95": 0.25396825396825395,
+            "hi95": 0.7182539682539683,
+            "n_tasks": 14
+          }
+        }
+      },
+      "sequential_group_stats": {
+        "pass": {
+          "n": 67,
+          "sum_delta": 0,
+          "mean_delta": 0.0,
+          "min_delta": 0,
+          "max_delta": 0,
+          "positive": 0,
+          "zero": 67,
+          "negative": 0,
+          "mean_extra_calls": 0.04477611940298507,
+          "sum_extra_calls": 3
+        },
+        "fail": {
+          "n": 79,
+          "sum_delta": 28,
+          "mean_delta": 0.35443037974683544,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 28,
+          "zero": 51,
+          "negative": 0,
+          "mean_extra_calls": 1.2025316455696202,
+          "sum_extra_calls": 95
+        }
+      },
+      "mean_delta": 0.18493150684931506,
+      "cost_interval_mean": {
+        "lambda_lo": 0.0,
+        "lambda_hi": 0.35443037974683544,
+        "nonempty": true
+      },
+      "cost_interval_statewise": {
+        "lambda_lo": 0,
+        "lambda_hi": 0,
+        "nonempty": true
+      },
+      "policy_grid": [
+        {
+          "model": "g",
+          "lambda": 0,
+          "verifier_utility": 0.5753424657534246,
+          "oracle_utility": 0.5753424657534246,
+          "utility_regret": 0.0,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 28
+        },
+        {
+          "model": "g",
+          "lambda": 0.01,
+          "verifier_utility": 0.5699315068493145,
+          "oracle_utility": 0.5734246575342464,
+          "utility_regret": 0.003493150684931945,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 28
+        },
+        {
+          "model": "g",
+          "lambda": 0.05,
+          "verifier_utility": 0.5482876712328777,
+          "oracle_utility": 0.5657534246575345,
+          "utility_regret": 0.017465753424656838,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 28
+        },
+        {
+          "model": "g",
+          "lambda": 0.1,
+          "verifier_utility": 0.5212328767123294,
+          "oracle_utility": 0.5561643835616439,
+          "utility_regret": 0.03493150684931445,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 28
+        },
+        {
+          "model": "g",
+          "lambda": 0.2,
+          "verifier_utility": 0.467123287671232,
+          "oracle_utility": 0.5369863013698628,
+          "utility_regret": 0.0698630136986308,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 28
+        },
+        {
+          "model": "g",
+          "lambda": 0.5,
+          "verifier_utility": 0.3047945205479452,
+          "oracle_utility": 0.4794520547945205,
+          "utility_regret": 0.17465753424657532,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 28
+        },
+        {
+          "model": "g",
+          "lambda": 1.0,
+          "verifier_utility": 0.03424657534246575,
+          "oracle_utility": 0.3835616438356164,
+          "utility_regret": 0.34931506849315064,
+          "verifier_success": 0.5753424657534246,
+          "oracle_success": 0.3835616438356164,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 0
+        }
+      ],
+      "same_budget_oracle": {
+        "78": {
+          "success": 84,
+          "rate": 0.5753424657534246,
+          "verifier_success": 84,
+          "verifier_rate": 0.5753424657534246,
+          "regret_success": 0
+        },
+        "79": {
+          "success": 84,
+          "rate": 0.5753424657534246,
+          "verifier_success": 84,
+          "verifier_rate": 0.5753424657534246,
+          "regret_success": 0
+        },
+        "80": {
+          "success": 84,
+          "rate": 0.5753424657534246,
+          "verifier_success": 84,
+          "verifier_rate": 0.5753424657534246,
+          "regret_success": 0
+        }
+      },
+      "gate_match_rate": 1.0,
+      "sequential_policy_grid": [
+        {
+          "lambda": 0,
+          "verifier_route_utility": 0.5753424657534246,
+          "oracle_utility": 0.5753424657534246,
+          "utility_regret": 0.0,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        },
+        {
+          "lambda": 0.01,
+          "verifier_route_utility": 0.5686301369863017,
+          "oracle_utility": 0.5734246575342464,
+          "utility_regret": 0.004794520547944714,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        },
+        {
+          "lambda": 0.05,
+          "verifier_route_utility": 0.5417808219178093,
+          "oracle_utility": 0.5657534246575345,
+          "utility_regret": 0.023972602739725235,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        },
+        {
+          "lambda": 0.1,
+          "verifier_route_utility": 0.5082191780821915,
+          "oracle_utility": 0.5561643835616439,
+          "utility_regret": 0.04794520547945236,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        },
+        {
+          "lambda": 0.2,
+          "verifier_route_utility": 0.4410958904109581,
+          "oracle_utility": 0.5369863013698628,
+          "utility_regret": 0.09589041095890471,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        },
+        {
+          "lambda": 0.5,
+          "verifier_route_utility": 0.23972602739726026,
+          "oracle_utility": 0.4794520547945205,
+          "utility_regret": 0.23972602739726026,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        },
+        {
+          "lambda": 1.0,
+          "verifier_route_utility": -0.0958904109589041,
+          "oracle_utility": 0.3835616438356164,
+          "utility_regret": 0.4794520547945205,
+          "verifier_route_success": 0.5753424657534246,
+          "oracle_success": 0.5753424657534246
+        }
+      ],
+      "archive_counts": {
+        "independent_82": 82,
+        "v3_django_more": 32,
+        "v3_django": 32
+      }
+    },
+    "q": {
+      "n": 146,
+      "group_stats": {
+        "pass": {
+          "n": 67,
+          "sum_delta": -2,
+          "mean_delta": -0.029850746268656716,
+          "min_delta": -1,
+          "max_delta": 0,
+          "positive": 0,
+          "zero": 65,
+          "negative": 2,
+          "task_bootstrap": {
+            "mean": -0.05128205128205128,
+            "lo95": -0.14102564102564102,
+            "hi95": 0.0,
+            "n_tasks": 13
+          }
+        },
+        "fail": {
+          "n": 79,
+          "sum_delta": 26,
+          "mean_delta": 0.3291139240506329,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 26,
+          "zero": 53,
+          "negative": 0,
+          "task_bootstrap": {
+            "mean": 0.3186507936507936,
+            "lo95": 0.13412698412698415,
+            "hi95": 0.5206349206349206,
+            "n_tasks": 14
+          }
+        }
+      },
+      "sequential_group_stats": {
+        "pass": {
+          "n": 67,
+          "sum_delta": 0,
+          "mean_delta": 0.0,
+          "min_delta": 0,
+          "max_delta": 0,
+          "positive": 0,
+          "zero": 67,
+          "negative": 0,
+          "mean_extra_calls": 0.04477611940298507,
+          "sum_extra_calls": 3
+        },
+        "fail": {
+          "n": 79,
+          "sum_delta": 31,
+          "mean_delta": 0.3924050632911392,
+          "min_delta": 0,
+          "max_delta": 1,
+          "positive": 31,
+          "zero": 48,
+          "negative": 0,
+          "mean_extra_calls": 1.2025316455696202,
+          "sum_extra_calls": 95
+        }
+      },
+      "mean_delta": 0.1643835616438356,
+      "cost_interval_mean": {
+        "lambda_lo": 0.0,
+        "lambda_hi": 0.3291139240506329,
+        "nonempty": true
+      },
+      "cost_interval_statewise": {
+        "lambda_lo": 0,
+        "lambda_hi": 0,
+        "nonempty": true
+      },
+      "policy_grid": [
+        {
+          "model": "q",
+          "lambda": 0,
+          "verifier_utility": 0.5616438356164384,
+          "oracle_utility": 0.5616438356164384,
+          "utility_regret": 0.0,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.5616438356164384,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 26
+        },
+        {
+          "model": "q",
+          "lambda": 0.01,
+          "verifier_utility": 0.5562328767123281,
+          "oracle_utility": 0.5598630136986302,
+          "utility_regret": 0.0036301369863021016,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.5616438356164384,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 26
+        },
+        {
+          "model": "q",
+          "lambda": 0.05,
+          "verifier_utility": 0.5345890410958912,
+          "oracle_utility": 0.5527397260273976,
+          "utility_regret": 0.0181506849315064,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.5616438356164384,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 26
+        },
+        {
+          "model": "q",
+          "lambda": 0.1,
+          "verifier_utility": 0.5075342465753432,
+          "oracle_utility": 0.5438356164383562,
+          "utility_regret": 0.03630136986301302,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.5616438356164384,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 26
+        },
+        {
+          "model": "q",
+          "lambda": 0.2,
+          "verifier_utility": 0.4534246575342457,
+          "oracle_utility": 0.5260273972602737,
+          "utility_regret": 0.07260273972602799,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.5616438356164384,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 26
+        },
+        {
+          "model": "q",
+          "lambda": 0.5,
+          "verifier_utility": 0.2910958904109589,
+          "oracle_utility": 0.4726027397260274,
+          "utility_regret": 0.1815068493150685,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.5616438356164384,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 26
+        },
+        {
+          "model": "q",
+          "lambda": 1.0,
+          "verifier_utility": 0.02054794520547945,
+          "oracle_utility": 0.3835616438356164,
+          "utility_regret": 0.363013698630137,
+          "verifier_success": 0.5616438356164384,
+          "oracle_success": 0.3835616438356164,
+          "verifier_extra_calls": 79,
+          "oracle_extra_calls": 0
+        }
+      ],
+      "same_budget_oracle": {
+        "78": {
+          "success": 82,
+          "rate": 0.5616438356164384,
+          "verifier_success": 82,
+          "verifier_rate": 0.5616438356164384,
+          "regret_success": 0
+        },
+        "79": {
+          "success": 82,
+          "rate": 0.5616438356164384,
+          "verifier_success": 82,
+          "verifier_rate": 0.5616438356164384,
+          "regret_success": 0
+        },
+        "80": {
+          "success": 82,
+          "rate": 0.5616438356164384,
+          "verifier_success": 82,
+          "verifier_rate": 0.5616438356164384,
+          "regret_success": 0
+        }
+      },
+      "gate_match_rate": 0.9657534246575342,
+      "sequential_policy_grid": [
+        {
+          "lambda": 0,
+          "verifier_route_utility": 0.5958904109589042,
+          "oracle_utility": 0.5958904109589042,
+          "utility_regret": 0.0,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5958904109589042
+        },
+        {
+          "lambda": 0.01,
+          "verifier_route_utility": 0.5891780821917811,
+          "oracle_utility": 0.5934246575342467,
+          "utility_regret": 0.004246575342465531,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5958904109589042
+        },
+        {
+          "lambda": 0.05,
+          "verifier_route_utility": 0.5623287671232889,
+          "oracle_utility": 0.5835616438356169,
+          "utility_regret": 0.021232876712327986,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5958904109589042
+        },
+        {
+          "lambda": 0.1,
+          "verifier_route_utility": 0.5287671232876711,
+          "oracle_utility": 0.5712328767123286,
+          "utility_regret": 0.042465753424657526,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5958904109589042
+        },
+        {
+          "lambda": 0.2,
+          "verifier_route_utility": 0.4616438356164375,
+          "oracle_utility": 0.5465753424657529,
+          "utility_regret": 0.08493150684931539,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5958904109589042
+        },
+        {
+          "lambda": 0.5,
+          "verifier_route_utility": 0.2602739726027397,
+          "oracle_utility": 0.4726027397260274,
+          "utility_regret": 0.2123287671232877,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5958904109589042
+        },
+        {
+          "lambda": 1.0,
+          "verifier_route_utility": -0.07534246575342465,
+          "oracle_utility": 0.3835616438356164,
+          "utility_regret": 0.45890410958904104,
+          "verifier_route_success": 0.5958904109589042,
+          "oracle_success": 0.5616438356164384
+        }
+      ],
+      "archive_counts": {
+        "independent_82": 82,
+        "v3_django_more": 32,
+        "v3_django": 32
+      }
+    }
+  },
+  "cost_coverage": {
+    "matched_probe_hidden_pairs": 156,
+    "total": 292
+  },
+  "degradation_file": "verifier_degradation.csv",
+  "ledger_file": "ledger_146.csv"
+}

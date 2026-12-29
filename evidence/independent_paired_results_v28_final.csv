@@ -1,0 +1,11 @@
+task_id,repository,model,stop,fixed,evaluator,note
+scikit-learn__scikit-learn-14141,scikit-learn/scikit-learn,Gemma-4-31B-IT,test_pass,test_pass,official_stop_hidden + direct_fixed,
+sphinx-doc__sphinx-8621,sphinx-doc/sphinx,Gemma-4-31B-IT,test_pass,patch_failure,official_stop_hidden + fixed_patch_invalid_target,Fixed patch targeted a nonexistent path in this checkout; counted as failed intervention.
+sphinx-doc__sphinx-9281,sphinx-doc/sphinx,Gemma-4-31B-IT,test_pass,test_pass,official_stop_hidden + direct_fixed_noop,Fixed patch was an empty hunk and left the passing state unchanged.
+sympy__sympy-15599,sympy/sympy,Gemma-4-31B-IT,test_fail,test_fail,official_stop_hidden + designated_assertion_check,Fixed patch did not satisfy the designated Mod regression assertions.
+django__django-16255,django/django,Qwen3.8-27B,test_pass,test_pass,official_stop_hidden + official_django_runner,
+pydata__xarray-6461,pydata/xarray,Qwen3.8-27B,test_fail,test_fail,official_stop_hidden + designated_assertion_check,Fixed patch did not satisfy the scalar keep_attrs assertion.
+scikit-learn__scikit-learn-14710,scikit-learn/scikit-learn,Qwen3.8-27B,test_pass,test_pass,official_stop_hidden + direct_fixed,
+scikit-learn__scikit-learn-25747,scikit-learn/scikit-learn,Qwen3.8-27B,test_pass,test_fail,official_stop_hidden + direct_fixed,Fixed patch preserved the original index and failed the designated new-index regression.
+sphinx-doc__sphinx-9230,sphinx-doc/sphinx,Qwen3.8-27B,test_pass,test_fail,official_stop_hidden + repaired_sphinx_runner,Fixed regex change did not satisfy the designated typed-parameter parse test.
+sphinx-doc__sphinx-9711,sphinx-doc/sphinx,Qwen3.8-27B,no_test_mapping,no_test_mapping,official_unmapped,"No frozen test mapping, excluded from pass-rate claims."

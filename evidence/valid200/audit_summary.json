@@ -1,0 +1,45 @@
+{
+  "g": {
+    "n": 200,
+    "stop": 86,
+    "fixed": 109,
+    "vgbc": 123,
+    "calls_vgbc": 90,
+    "rescues": 37,
+    "breaks": 0,
+    "fixed_calls": 200,
+    "call_saving": 0.55
+  },
+  "q": {
+    "n": 200,
+    "stop": 86,
+    "fixed": 109,
+    "vgbc": 123,
+    "calls_vgbc": 90,
+    "rescues": 37,
+    "breaks": 0,
+    "fixed_calls": 200,
+    "call_saving": 0.55
+  },
+  "audit": {
+    "states": 200,
+    "tasks": 13,
+    "task_ids": [
+      "10844",
+      "10908",
+      "1142",
+      "11618",
+      "12481",
+      "12489",
+      "12585",
+      "1766",
+      "1921",
+      "2317",
+      "2931",
+      "5014",
+      "5414"
+    ],
+    "same_raw_outputs": null,
+    "same_outcome_rows": 11
+  }
+}

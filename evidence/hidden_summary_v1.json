@@ -1,0 +1,78 @@
+{
+  "evaluation_version": "V28-hidden-1.0",
+  "evaluation_mode": "official SWE-bench test_patch direct isolated execution",
+  "n_valid_candidates": 10,
+  "status_counts": {
+    "test_pass": 7,
+    "test_fail": 2,
+    "no_test_mapping": 1
+  },
+  "test_patch_source": "HF parquet cache for SWE-bench Verified",
+  "docker_runtime_available": false,
+  "environment_note": "No Docker daemon/socket on 10.178.157.221. Repository-specific isolated direct runners were used after visible-environment recovery.",
+  "results": [
+    {
+      "task_id": "scikit-learn__scikit-learn-14141",
+      "model": "Gemma-4-31B-IT",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-8621",
+      "model": "Gemma-4-31B-IT",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-9281",
+      "model": "Gemma-4-31B-IT",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "sympy__sympy-15599",
+      "model": "Gemma-4-31B-IT",
+      "status": "test_fail"
+    },
+    {
+      "task_id": "django__django-16255",
+      "model": "Qwen3.8-27B",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "pydata__xarray-6461",
+      "model": "Qwen3.8-27B",
+      "status": "test_fail"
+    },
+    {
+      "task_id": "scikit-learn__scikit-learn-14710",
+      "model": "Qwen3.8-27B",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "scikit-learn__scikit-learn-25747",
+      "model": "Qwen3.8-27B",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-9230",
+      "model": "Qwen3.8-27B",
+      "status": "test_pass"
+    },
+    {
+      "task_id": "sphinx-doc__sphinx-9711",
+      "model": "Qwen3.8-27B",
+      "status": "no_test_mapping"
+    }
+  ],
+  "mapped_tasks": 9,
+  "mapped_pass_rate": 0.7778,
+  "by_model": {
+    "Gemma-4-31B-IT": {
+      "test_pass": 3,
+      "test_fail": 1
+    },
+    "Qwen3.8-27B": {
+      "test_pass": 4,
+      "test_fail": 1,
+      "no_test_mapping": 1
+    }
+  }
+}

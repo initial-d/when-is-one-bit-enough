@@ -1,0 +1,31 @@
+{
+  "checkpoints": 190,
+  "tasks": 12,
+  "models": {
+    "gemma4_31b_it": {
+      "stop": 74,
+      "fixed_replan": 109,
+      "gated_escalation": 118,
+      "model_calls_fixed": 190,
+      "model_calls_gated": 133,
+      "diagnostics_gated": 282,
+      "cost_units_fixed": 327.360,
+      "cost_units_gated": 250.655,
+      "rescues_gated": 44,
+      "breaks_gated": 0
+    },
+    "qwen3_8_27b": {
+      "stop": 74,
+      "fixed_replan": 107,
+      "gated_escalation": 118,
+      "model_calls_fixed": 190,
+      "model_calls_gated": 132,
+      "diagnostics_gated": 282,
+      "cost_units_fixed": 317.657,
+      "cost_units_gated": 240.949,
+      "rescues_gated": 44,
+      "breaks_gated": 0
+    }
+  },
+  "caveat": "The 190 checkpoints come from 12 tasks and are correlated. The diagnostic and hidden evaluator remain in the same custom worker framework."
+}
