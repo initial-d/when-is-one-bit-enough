@@ -4,7 +4,7 @@ Date: 2026-12-27
 
 ## Evaluator
 
-The official SWE-bench Verified harness ran on dev05 with Docker enabled. A one-task pilot completed first and confirmed official image creation, patch application, test execution, and report writing.
+The official SWE-bench Verified harness ran on the remote evaluation host with Docker enabled. A one-task pilot completed first and confirmed official image creation, patch application, test execution, and report writing.
 
 The full run used `/tmp/official_predictions_v28.jsonl` with 450 submitted predictions and 8 workers. The raw harness report included the 500-instance test split, so 50 non-submitted instances were excluded from the reconstructed analysis.
 

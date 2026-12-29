@@ -9,7 +9,7 @@
   },
   "test_patch_source": "HF parquet cache for SWE-bench Verified",
   "docker_runtime_available": false,
-  "environment_note": "No Docker daemon/socket on 10.178.157.221. Repository-specific isolated direct runners were used after visible-environment recovery.",
+  "environment_note": "No Docker daemon/socket was available on the evaluation host. Repository-specific isolated direct runners were used after visible-environment recovery.",
   "results": [
     {
       "task_id": "scikit-learn__scikit-learn-14141",
